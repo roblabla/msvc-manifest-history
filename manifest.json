@@ -2,22 +2,22 @@
   "manifestVersion": "1.1",
   "engineVersion": "1.18.1063.29791",
   "info": {
-    "id": "VisualStudio/15.9.86+37930.9",
+    "id": "VisualStudio/15.9.87+38010.15",
     "buildBranch": "d15.9",
-    "buildVersion": "15.9.37930.9",
+    "buildVersion": "15.9.38010.15",
     "localBuild": "build-lab",
     "manifestName": "VisualStudio",
     "manifestType": "installer",
-    "productDisplayVersion": "15.9.86",
+    "productDisplayVersion": "15.9.87",
     "productLine": "Dev15",
     "productLineVersion": "2017",
     "productMilestone": "RTW",
     "productMilestoneIsPreRelease": "False",
     "productName": "Visual Studio",
-    "productPatchVersion": "86",
+    "productPatchVersion": "87",
     "productPreReleaseMilestoneSuffix": "1.0",
     "productRelease": "RTW",
-    "productSemanticVersion": "15.9.86+37930.9"
+    "productSemanticVersion": "15.9.87+38010.15"
   },
   "signers": [
     {
@@ -311,7 +311,7 @@
           "fileName": "AndroidSDKInstall.ps1",
           "sha256": "D4A78446D19FA33C7B4377B51F192D366F2401D0AEEE41CF42EB4D20FD8E10B2",
           "size": 43884,
-          "url": "https://download.visualstudio.microsoft.com/download/pr/9c314eab-bde7-4cc1-adc1-a120c57b4b92/D4A78446D19FA33C7B4377B51F192D366F2401D0AEEE41CF42EB4D20FD8E10B2/AndroidSDKInstall.ps1",
+          "url": "https://download.visualstudio.microsoft.com/download/pr/a187f4ed-3700-475d-b62e-6b410b22d613/D4A78446D19FA33C7B4377B51F192D366F2401D0AEEE41CF42EB4D20FD8E10B2/AndroidSDKInstall.ps1",
           "signer": {
             "$ref": "2"
           }
@@ -392,7 +392,7 @@
           "fileName": "AndroidSDKPrivateInstall.ps1",
           "sha256": "1B10F3E6D6796580A6DC0FA748BD0B273FFCDA56B3483EBC84024346F4C11A03",
           "size": 52558,
-          "url": "https://download.visualstudio.microsoft.com/download/pr/9c314eab-bde7-4cc1-adc1-a120c57b4b92/1B10F3E6D6796580A6DC0FA748BD0B273FFCDA56B3483EBC84024346F4C11A03/AndroidSDKPrivateInstall.ps1",
+          "url": "https://download.visualstudio.microsoft.com/download/pr/a187f4ed-3700-475d-b62e-6b410b22d613/1B10F3E6D6796580A6DC0FA748BD0B273FFCDA56B3483EBC84024346F4C11A03/AndroidSDKPrivateInstall.ps1",
           "signer": {
             "$ref": "2"
           }
@@ -468,7 +468,7 @@
           "fileName": "AndroidSDKInstall.ps1",
           "sha256": "D4A78446D19FA33C7B4377B51F192D366F2401D0AEEE41CF42EB4D20FD8E10B2",
           "size": 43884,
-          "url": "https://download.visualstudio.microsoft.com/download/pr/9c314eab-bde7-4cc1-adc1-a120c57b4b92/D4A78446D19FA33C7B4377B51F192D366F2401D0AEEE41CF42EB4D20FD8E10B2/AndroidSDKInstall.ps1",
+          "url": "https://download.visualstudio.microsoft.com/download/pr/a187f4ed-3700-475d-b62e-6b410b22d613/D4A78446D19FA33C7B4377B51F192D366F2401D0AEEE41CF42EB4D20FD8E10B2/AndroidSDKInstall.ps1",
           "signer": {
             "$ref": "2"
           }
@@ -517,7 +517,7 @@
           "fileName": "AndroidSDKPrivateInstall.ps1",
           "sha256": "4DB229E76804775504F9D05C6C9D1EB9F9D0285332FB71229E08AE090DC29FE8",
           "size": 53741,
-          "url": "https://download.visualstudio.microsoft.com/download/pr/9c314eab-bde7-4cc1-adc1-a120c57b4b92/4DB229E76804775504F9D05C6C9D1EB9F9D0285332FB71229E08AE090DC29FE8/AndroidSDKPrivateInstall.ps1",
+          "url": "https://download.visualstudio.microsoft.com/download/pr/a187f4ed-3700-475d-b62e-6b410b22d613/4DB229E76804775504F9D05C6C9D1EB9F9D0285332FB71229E08AE090DC29FE8/AndroidSDKPrivateInstall.ps1",
           "signer": {
             "$ref": "7"
           }
@@ -593,7 +593,7 @@
           "fileName": "AndroidSDKPrivateInstall.ps1",
           "sha256": "1B10F3E6D6796580A6DC0FA748BD0B273FFCDA56B3483EBC84024346F4C11A03",
           "size": 52558,
-          "url": "https://download.visualstudio.microsoft.com/download/pr/9c314eab-bde7-4cc1-adc1-a120c57b4b92/1B10F3E6D6796580A6DC0FA748BD0B273FFCDA56B3483EBC84024346F4C11A03/AndroidSDKPrivateInstall.ps1",
+          "url": "https://download.visualstudio.microsoft.com/download/pr/a187f4ed-3700-475d-b62e-6b410b22d613/1B10F3E6D6796580A6DC0FA748BD0B273FFCDA56B3483EBC84024346F4C11A03/AndroidSDKPrivateInstall.ps1",
           "signer": {
             "$ref": "2"
           }
@@ -669,7 +669,7 @@
           "fileName": "AndroidSDKPrivateInstall.ps1",
           "sha256": "1B10F3E6D6796580A6DC0FA748BD0B273FFCDA56B3483EBC84024346F4C11A03",
           "size": 52558,
-          "url": "https://download.visualstudio.microsoft.com/download/pr/9c314eab-bde7-4cc1-adc1-a120c57b4b92/1B10F3E6D6796580A6DC0FA748BD0B273FFCDA56B3483EBC84024346F4C11A03/AndroidSDKPrivateInstall.ps1",
+          "url": "https://download.visualstudio.microsoft.com/download/pr/a187f4ed-3700-475d-b62e-6b410b22d613/1B10F3E6D6796580A6DC0FA748BD0B273FFCDA56B3483EBC84024346F4C11A03/AndroidSDKPrivateInstall.ps1",
           "signer": {
             "$ref": "2"
           }
@@ -821,7 +821,7 @@
           "fileName": "AndroidSDKPrivateInstall.ps1",
           "sha256": "4DB229E76804775504F9D05C6C9D1EB9F9D0285332FB71229E08AE090DC29FE8",
           "size": 53741,
-          "url": "https://download.visualstudio.microsoft.com/download/pr/9c314eab-bde7-4cc1-adc1-a120c57b4b92/4DB229E76804775504F9D05C6C9D1EB9F9D0285332FB71229E08AE090DC29FE8/AndroidSDKPrivateInstall.ps1",
+          "url": "https://download.visualstudio.microsoft.com/download/pr/a187f4ed-3700-475d-b62e-6b410b22d613/4DB229E76804775504F9D05C6C9D1EB9F9D0285332FB71229E08AE090DC29FE8/AndroidSDKPrivateInstall.ps1",
           "signer": {
             "$ref": "7"
           }
@@ -1399,7 +1399,7 @@
           "fileName": "AndroidSDKPrivateInstall.ps1",
           "sha256": "1B10F3E6D6796580A6DC0FA748BD0B273FFCDA56B3483EBC84024346F4C11A03",
           "size": 52558,
-          "url": "https://download.visualstudio.microsoft.com/download/pr/9c314eab-bde7-4cc1-adc1-a120c57b4b92/1B10F3E6D6796580A6DC0FA748BD0B273FFCDA56B3483EBC84024346F4C11A03/AndroidSDKPrivateInstall.ps1",
+          "url": "https://download.visualstudio.microsoft.com/download/pr/a187f4ed-3700-475d-b62e-6b410b22d613/1B10F3E6D6796580A6DC0FA748BD0B273FFCDA56B3483EBC84024346F4C11A03/AndroidSDKPrivateInstall.ps1",
           "signer": {
             "$ref": "2"
           }
@@ -1475,7 +1475,7 @@
           "fileName": "AndroidSDKPrivateInstall.ps1",
           "sha256": "1B10F3E6D6796580A6DC0FA748BD0B273FFCDA56B3483EBC84024346F4C11A03",
           "size": 52558,
-          "url": "https://download.visualstudio.microsoft.com/download/pr/9c314eab-bde7-4cc1-adc1-a120c57b4b92/1B10F3E6D6796580A6DC0FA748BD0B273FFCDA56B3483EBC84024346F4C11A03/AndroidSDKPrivateInstall.ps1",
+          "url": "https://download.visualstudio.microsoft.com/download/pr/a187f4ed-3700-475d-b62e-6b410b22d613/1B10F3E6D6796580A6DC0FA748BD0B273FFCDA56B3483EBC84024346F4C11A03/AndroidSDKPrivateInstall.ps1",
           "signer": {
             "$ref": "2"
           }
@@ -1513,7 +1513,7 @@
           "fileName": "AndroidSDKInstall.ps1",
           "sha256": "D4A78446D19FA33C7B4377B51F192D366F2401D0AEEE41CF42EB4D20FD8E10B2",
           "size": 43884,
-          "url": "https://download.visualstudio.microsoft.com/download/pr/9c314eab-bde7-4cc1-adc1-a120c57b4b92/D4A78446D19FA33C7B4377B51F192D366F2401D0AEEE41CF42EB4D20FD8E10B2/AndroidSDKInstall.ps1",
+          "url": "https://download.visualstudio.microsoft.com/download/pr/a187f4ed-3700-475d-b62e-6b410b22d613/D4A78446D19FA33C7B4377B51F192D366F2401D0AEEE41CF42EB4D20FD8E10B2/AndroidSDKInstall.ps1",
           "signer": {
             "$ref": "2"
           }
@@ -1583,7 +1583,7 @@
           "fileName": "AndroidSDKInstall.ps1",
           "sha256": "D4A78446D19FA33C7B4377B51F192D366F2401D0AEEE41CF42EB4D20FD8E10B2",
           "size": 43884,
-          "url": "https://download.visualstudio.microsoft.com/download/pr/9c314eab-bde7-4cc1-adc1-a120c57b4b92/D4A78446D19FA33C7B4377B51F192D366F2401D0AEEE41CF42EB4D20FD8E10B2/AndroidSDKInstall.ps1",
+          "url": "https://download.visualstudio.microsoft.com/download/pr/a187f4ed-3700-475d-b62e-6b410b22d613/D4A78446D19FA33C7B4377B51F192D366F2401D0AEEE41CF42EB4D20FD8E10B2/AndroidSDKInstall.ps1",
           "signer": {
             "$ref": "2"
           }
@@ -1671,7 +1671,7 @@
           "fileName": "AndroidSDKPrivateInstall.ps1",
           "sha256": "1B10F3E6D6796580A6DC0FA748BD0B273FFCDA56B3483EBC84024346F4C11A03",
           "size": 52558,
-          "url": "https://download.visualstudio.microsoft.com/download/pr/9c314eab-bde7-4cc1-adc1-a120c57b4b92/1B10F3E6D6796580A6DC0FA748BD0B273FFCDA56B3483EBC84024346F4C11A03/AndroidSDKPrivateInstall.ps1",
+          "url": "https://download.visualstudio.microsoft.com/download/pr/a187f4ed-3700-475d-b62e-6b410b22d613/1B10F3E6D6796580A6DC0FA748BD0B273FFCDA56B3483EBC84024346F4C11A03/AndroidSDKPrivateInstall.ps1",
           "signer": {
             "$ref": "2"
           }
@@ -10708,7 +10708,7 @@
           "fileName": "cordova-platforms-6.3.1.zip",
           "sha256": "FC7DB06D7C003706FB4C98CF41AC358808D7B4AE9A93C9CC4EE2FE59C503234F",
           "size": 7413963,
-          "url": "https://download.visualstudio.microsoft.com/download/pr/9c314eab-bde7-4cc1-adc1-a120c57b4b92/FC7DB06D7C003706FB4C98CF41AC358808D7B4AE9A93C9CC4EE2FE59C503234F/cordova-platforms-6.3.1.zip"
+          "url": "https://download.visualstudio.microsoft.com/download/pr/a187f4ed-3700-475d-b62e-6b410b22d613/FC7DB06D7C003706FB4C98CF41AC358808D7B4AE9A93C9CC4EE2FE59C503234F/cordova-platforms-6.3.1.zip"
         }
       ],
       "relativePath": "[UserProfile].cordova\\lib\\npm_cache",
@@ -10725,7 +10725,7 @@
           "fileName": "Toolset-6.3.1.zip",
           "sha256": "CBFD33EDE63F933A4B86D040D1FEFF76690C904DDB738373A4847F44BE236755",
           "size": 29887560,
-          "url": "https://download.visualstudio.microsoft.com/download/pr/9c314eab-bde7-4cc1-adc1-a120c57b4b92/CBFD33EDE63F933A4B86D040D1FEFF76690C904DDB738373A4847F44BE236755/Toolset-6.3.1.zip"
+          "url": "https://download.visualstudio.microsoft.com/download/pr/a187f4ed-3700-475d-b62e-6b410b22d613/CBFD33EDE63F933A4B86D040D1FEFF76690C904DDB738373A4847F44BE236755/Toolset-6.3.1.zip"
         }
       ],
       "relativePath": "[CommonApplicationData]Microsoft\\VisualStudio\\MDA\\[InstanceID]\\taco-toolset-6.3.1",
@@ -106614,7 +106614,7 @@
           "fileName": "VC_redist.x64.exe",
           "sha256": "7cf24eba2bd67ea6229b7dd131e06f4e92ebefc06e36fe401cdd227d7ed78264",
           "size": 15324768,
-          "url": "https://download.visualstudio.microsoft.com/download/pr/e00f91a0-692e-47c4-ba26-d8d7df514a01/7CF24EBA2BD67EA6229B7DD131E06F4E92EBEFC06E36FE401CDD227D7ED78264/VC_redist.x64.exe",
+          "url": "https://download.visualstudio.microsoft.com/download/pr/b9e5ef38-0c49-47cd-8e74-d65144c3a185/7CF24EBA2BD67EA6229B7DD131E06F4E92EBEFC06E36FE401CDD227D7ED78264/VC_redist.x64.exe",
           "signer": {
             "$ref": "3"
           }
@@ -106800,7 +106800,7 @@
           "fileName": "VC_redist.arm64.exe",
           "sha256": "6ff3556cc5601358e569694a1c0828e623633f4cebcd98e6cbc029f3357b2149",
           "size": 7373208,
-          "url": "https://download.visualstudio.microsoft.com/download/pr/e00f91a0-692e-47c4-ba26-d8d7df514a01/6FF3556CC5601358E569694A1C0828E623633F4CEBCD98E6CBC029F3357B2149/VC_redist.arm64.exe",
+          "url": "https://download.visualstudio.microsoft.com/download/pr/b9e5ef38-0c49-47cd-8e74-d65144c3a185/6FF3556CC5601358E569694A1C0828E623633F4CEBCD98E6CBC029F3357B2149/VC_redist.arm64.exe",
           "signer": {
             "$ref": "3"
           }
@@ -106855,7 +106855,7 @@
           "fileName": "VC_redist.x64.exe",
           "sha256": "7cf24eba2bd67ea6229b7dd131e06f4e92ebefc06e36fe401cdd227d7ed78264",
           "size": 15324768,
-          "url": "https://download.visualstudio.microsoft.com/download/pr/e00f91a0-692e-47c4-ba26-d8d7df514a01/7CF24EBA2BD67EA6229B7DD131E06F4E92EBEFC06E36FE401CDD227D7ED78264/VC_redist.x64.exe",
+          "url": "https://download.visualstudio.microsoft.com/download/pr/b9e5ef38-0c49-47cd-8e74-d65144c3a185/7CF24EBA2BD67EA6229B7DD131E06F4E92EBEFC06E36FE401CDD227D7ED78264/VC_redist.x64.exe",
           "signer": {
             "$ref": "3"
           }
@@ -113053,14 +113053,14 @@
     },
     {
       "id": "Microsoft.VisualStudio.Blend",
-      "version": "15.9.37930.9",
+      "version": "15.9.38010.15",
       "type": "Vsix",
       "payloads": [
         {
           "fileName": "payload.vsix",
-          "sha256": "dff56946eb88529a7fd7838f55128ad2a9eff17449e28906d3ec1092d5035390",
-          "size": 431620,
-          "url": "https://download.visualstudio.microsoft.com/download/pr/9c314eab-bde7-4cc1-adc1-a120c57b4b92/dff56946eb88529a7fd7838f55128ad2a9eff17449e28906d3ec1092d5035390/payload.vsix",
+          "sha256": "a5fde2ee80b0fb7da7e12beb870de9775eb9f732b4a94f7bac45202da3c42fd0",
+          "size": 431515,
+          "url": "https://download.visualstudio.microsoft.com/download/pr/a187f4ed-3700-475d-b62e-6b410b22d613/a5fde2ee80b0fb7da7e12beb870de9775eb9f732b4a94f7bac45202da3c42fd0/payload.vsix",
           "signer": {
             "$ref": "1"
           }
@@ -113070,7 +113070,7 @@
         "ignoreChanges": true
       },
       "installSizes": {
-        "targetDrive": 1386790
+        "targetDrive": 1386702
       }
     },
     {
@@ -174118,14 +174118,14 @@
     },
     {
       "id": "Microsoft.VisualStudio.Devenv",
-      "version": "15.9.37930.9",
+      "version": "15.9.38010.15",
       "type": "Vsix",
       "payloads": [
         {
           "fileName": "payload.vsix",
-          "sha256": "c79b1f548a3981976acf619dc1751ffb75283621cb8048ebad49d28923a8fdf8",
-          "size": 398245,
-          "url": "https://download.visualstudio.microsoft.com/download/pr/9c314eab-bde7-4cc1-adc1-a120c57b4b92/c79b1f548a3981976acf619dc1751ffb75283621cb8048ebad49d28923a8fdf8/payload.vsix",
+          "sha256": "9a70bee87317423b6a649094c4f7621370db4c9caf88b43e8b7905e285eb97e8",
+          "size": 398190,
+          "url": "https://download.visualstudio.microsoft.com/download/pr/a187f4ed-3700-475d-b62e-6b410b22d613/9a70bee87317423b6a649094c4f7621370db4c9caf88b43e8b7905e285eb97e8/payload.vsix",
           "signer": {
             "$ref": "1"
           }
@@ -174135,7 +174135,7 @@
         "ignoreChanges": true
       },
       "installSizes": {
-        "targetDrive": 977205
+        "targetDrive": 977165
       },
       "dependencies": {
         "Microsoft.VisualStudio.Devenv.Resources": "[15.0,16.0)"
@@ -181487,15 +181487,15 @@
     },
     {
       "id": "Microsoft.VisualStudio.IISExpress.Msi",
-      "version": "15.9.34829.251",
+      "version": "15.9.38010.15",
       "type": "Msi",
       "chip": "x64",
       "payloads": [
         {
           "fileName": "iisexpress_amd64_en-US.msi",
-          "sha256": "0952a24841e070eddaf708ab04df7322f0d8ebe100b5d64bcc514931f74e20d3",
-          "size": 11358208,
-          "url": "https://download.visualstudio.microsoft.com/download/pr/a4bb774c-ce99-4516-a414-752dabb8918c/0952a24841e070eddaf708ab04df7322f0d8ebe100b5d64bcc514931f74e20d3/iisexpress_amd64_en-us.msi",
+          "sha256": "6e02d1279ecf85b30f04d91c40eba2c7c3d481e90ef79b8470112c20bec94335",
+          "size": 11919360,
+          "url": "https://download.visualstudio.microsoft.com/download/pr/a187f4ed-3700-475d-b62e-6b410b22d613/6e02d1279ecf85b30f04d91c40eba2c7c3d481e90ef79b8470112c20bec94335/iisexpress_amd64_en-US.msi",
           "signer": {
             "$ref": "3"
           }
@@ -181503,11 +181503,11 @@
       ],
       "msiProperties": {
         "INSTALLEDBY": "VisualStudio",
-        "VSVERSION": "15.0.34829.251"
+        "VSVERSION": "15.0.38010.15"
       },
-      "productCode": "{A43F6F96-4CED-4152-8086-AF954755E324}",
+      "productCode": "{34AE8744-AE0D-4882-9FE4-F757D0AF17DC}",
       "upgradeCode": "{92594EBF-0B05-4BBF-84D0-6186FCFC7591}",
-      "productVersion": "10.0.8608",
+      "productVersion": "10.0.12210",
       "productLanguage": 1033,
       "visible": true,
       "providerKey": "{13FD7E30-D2F1-498D-ABC2-A4242DB6610E}",
@@ -181518,15 +181518,15 @@
     },
     {
       "id": "Microsoft.VisualStudio.IISExpress.Msi",
-      "version": "15.9.34829.251",
+      "version": "15.9.38010.15",
       "type": "Msi",
       "chip": "x86",
       "payloads": [
         {
           "fileName": "iisexpress_x86_en-US.msi",
-          "sha256": "b81b66ad97aa2907dde61e27e573b79fe32aea6c89ac74a6d976e92a46083a88",
-          "size": 5206016,
-          "url": "https://download.visualstudio.microsoft.com/download/pr/a4bb774c-ce99-4516-a414-752dabb8918c/b81b66ad97aa2907dde61e27e573b79fe32aea6c89ac74a6d976e92a46083a88/iisexpress_x86_en-US.msi",
+          "sha256": "9a23d093fd20c1ce2258c9beff87cad51d0932c1c2e76c7eeea3f481b7c6af78",
+          "size": 5836800,
+          "url": "https://download.visualstudio.microsoft.com/download/pr/a187f4ed-3700-475d-b62e-6b410b22d613/9a23d093fd20c1ce2258c9beff87cad51d0932c1c2e76c7eeea3f481b7c6af78/iisexpress_x86_en-US.msi",
           "signer": {
             "$ref": "3"
           }
@@ -181534,11 +181534,11 @@
       ],
       "msiProperties": {
         "INSTALLEDBY": "VisualStudio",
-        "VSVERSION": "15.0.34829.251"
+        "VSVERSION": "15.0.38010.15"
       },
-      "productCode": "{6BF6B88E-6387-45B0-8BFF-17FB0FF65A41}",
+      "productCode": "{1C48B414-A788-420F-B7E8-78F583A3F243}",
       "upgradeCode": "{92594EBF-0B05-4BBF-84D0-6186FCFC7591}",
-      "productVersion": "10.0.8608",
+      "productVersion": "10.0.12210",
       "productLanguage": 1033,
       "visible": true,
       "providerKey": "{61F97EA0-3E4D-47E9-90FF-B75C16735DEE}",
@@ -188918,7 +188918,7 @@
     },
     {
       "id": "Microsoft.VisualStudio.Product.BuildTools",
-      "version": "15.9.37930.9",
+      "version": "15.9.38010.15",
       "type": "Product",
       "installParams": null,
       "launchParams": {
@@ -188929,7 +188929,7 @@
         "base64": "PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCA0MCI+DQogIDxzdHlsZT4uaWNvbi1jYW52YXMtdHJhbnNwYXJlbnR7b3BhY2l0eTowO2ZpbGw6I2Y2ZjZmNn0uYnJhbmQtdnNpZGV7ZmlsbDojODY1ZmM1fTwvc3R5bGU+DQogIDxwYXRoIGNsYXNzPSJpY29uLWNhbnZhcy10cmFuc3BhcmVudCIgZD0iTTQwIDQwSDBWMGg0MHY0MHoiIGlkPSJjYW52YXMiLz4NCiAgPHBhdGggY2xhc3M9ImJyYW5kLXZzaWRlIiBkPSJNMzAuMjIxLS4wMDJMMTMuODg3IDE2LjE2IDQuMDUyIDguNzQ2IDAgMTAuMTAyVjI5LjlsNC4wNTIgMS4zNTYgOS44MzUtNy40MTQgMTYuMzM0IDE2LjE2TDQwIDM1Ljg0MlY0LjE1OGwtOS43NzktNC4xNnpNNC4wNTIgMjUuODlWMTQuMTExTDEwLjAwNCAyMGwtNS45NTIgNS44OXpNMzAgMjguNDcyTDE4Ljk4MyAyMCAzMCAxMS41Mjh2MTYuOTQ0eiIvPg0KPC9zdmc+"
       },
       "defaultInstallDirectory": "[ProgramFilesFolder]Microsoft Visual Studio\\2017\\BuildTools",
-      "releaseNotes": "https://go.microsoft.com/fwlink/?LinkId=660692#15.9.86",
+      "releaseNotes": "https://go.microsoft.com/fwlink/?LinkId=660692#15.9.87",
       "thirdPartyNotices": "https://go.microsoft.com/fwlink/?LinkId=660708",
       "dependencies": {
         "Microsoft.VisualStudio.Workload.MSBuildTools": "[15.0,16.0)",
@@ -189195,7 +189195,7 @@
     },
     {
       "id": "Microsoft.VisualStudio.Product.Community",
-      "version": "15.9.37930.9",
+      "version": "15.9.38010.15",
       "type": "Product",
       "installParams": {
         "fileName": "[InstallDir]\\Common7\\IDE\\VSFinalizer.exe",
@@ -189229,7 +189229,7 @@
         "base64": "PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+DQogIDxzdHlsZT4uaWNvbi1jYW52YXMtdHJhbnNwYXJlbnR7b3BhY2l0eTowO2ZpbGw6I2Y2ZjZmNn0uYnJhbmQtdnNpZGV7ZmlsbDojODY1ZmM1fTwvc3R5bGU+DQogIDxwYXRoIGNsYXNzPSJpY29uLWNhbnZhcy10cmFuc3BhcmVudCIgZD0iTTI0IDI0SDBWMGgyNHYyNHoiIGlkPSJjYW52YXMiLz4NCiAgPHBhdGggY2xhc3M9ImJyYW5kLXZzaWRlIiBkPSJNNi4xODcgMTEuNTQ2TDExLjY5OSAxN2wzLjMtMS40MDRWNC45MDRsLTMuMy0xLjQwNC01LjUxMiA1LjQ1NC0zLjMyLTIuNTAyTDEuNSA2LjkxdjYuNjgxbDEuMzY3LjQ1OCAzLjMyLTIuNTAzem01LjUxMi00LjE1NXY1LjcxOEw3LjkwNiAxMC4yNWwzLjc5My0yLjg1OXptLTguODMyLjg3MmwyLjAwOSAxLjk4Ny0yLjAwOSAxLjk4OFY4LjI2M3pNMjQgMi40OTV2MTkuMDExTDE4IDI0IDAgMTguNXYtLjU2M2wxOCAxLjU0N1YwbDYgMi40OTV6IiBpZD0iaWNvbkJnIi8+DQo8L3N2Zz4="
       },
       "defaultInstallDirectory": "[ProgramFilesFolder]Microsoft Visual Studio\\2017\\Community",
-      "releaseNotes": "https://go.microsoft.com/fwlink/?LinkId=660692#15.9.86",
+      "releaseNotes": "https://go.microsoft.com/fwlink/?LinkId=660692#15.9.87",
       "thirdPartyNotices": "https://go.microsoft.com/fwlink/?LinkId=660708",
       "recommendSelection": true,
       "supportsDownloadThenInstall": true,
@@ -189590,7 +189590,7 @@
     },
     {
       "id": "Microsoft.VisualStudio.Product.Enterprise",
-      "version": "15.9.37930.9",
+      "version": "15.9.38010.15",
       "type": "Product",
       "installParams": {
         "fileName": "[InstallDir]\\Common7\\IDE\\VSFinalizer.exe",
@@ -189624,7 +189624,7 @@
         "base64": "PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+DQogIDxzdHlsZT4uaWNvbi1jYW52YXMtdHJhbnNwYXJlbnR7b3BhY2l0eTowO2ZpbGw6I2Y2ZjZmNn0uYnJhbmQtdnNpZGV7ZmlsbDojODY1ZmM1fTwvc3R5bGU+DQogIDxwYXRoIGNsYXNzPSJpY29uLWNhbnZhcy10cmFuc3BhcmVudCIgZD0iTTI0IDI0SDBWMGgyNHYyNHoiIGlkPSJjYW52YXMiLz4NCiAgPHBhdGggY2xhc3M9ImJyYW5kLXZzaWRlIiBkPSJNNi4xODcgMTEuNTQ2TDExLjY5OSAxN2wzLjMtMS40MDRWNC45MDRsLTMuMy0xLjQwNC01LjUxMiA1LjQ1NC0zLjMyLTIuNTAyTDEuNSA2LjkxdjYuNjgxbDEuMzY3LjQ1OCAzLjMyLTIuNTAzem01LjUxMi00LjE1NXY1LjcxOEw3LjkwNiAxMC4yNWwzLjc5My0yLjg1OXptLTguODMyLjg3MmwyLjAwOSAxLjk4Ny0yLjAwOSAxLjk4OFY4LjI2M3pNMjQgMi40OTV2MTkuMDExTDE4IDI0IDAgMTguNXYtLjU2M2wxOCAxLjU0N1YwbDYgMi40OTV6IiBpZD0iaWNvbkJnIi8+DQo8L3N2Zz4="
       },
       "defaultInstallDirectory": "[ProgramFilesFolder]Microsoft Visual Studio\\2017\\Enterprise",
-      "releaseNotes": "https://go.microsoft.com/fwlink/?LinkId=660692#15.9.86",
+      "releaseNotes": "https://go.microsoft.com/fwlink/?LinkId=660692#15.9.87",
       "thirdPartyNotices": "https://go.microsoft.com/fwlink/?LinkId=660708",
       "recommendSelection": true,
       "supportsDownloadThenInstall": true,
@@ -189993,7 +189993,7 @@
     },
     {
       "id": "Microsoft.VisualStudio.Product.FeedbackClient",
-      "version": "15.9.37930.9",
+      "version": "15.9.38010.15",
       "type": "Product",
       "installParams": null,
       "launchParams": {
@@ -190004,7 +190004,7 @@
         "base64": "PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCA0MCI+DQogIDxzdHlsZT4uaWNvbi1jYW52YXMtdHJhbnNwYXJlbnR7b3BhY2l0eTowO2ZpbGw6I2Y2ZjZmNn0uYnJhbmQtdnNpZGV7ZmlsbDojODY1ZmM1fTwvc3R5bGU+DQogIDxwYXRoIGNsYXNzPSJpY29uLWNhbnZhcy10cmFuc3BhcmVudCIgZD0iTTQwIDQwSDBWMGg0MHY0MHoiIGlkPSJjYW52YXMiLz4NCiAgPHBhdGggY2xhc3M9ImJyYW5kLXZzaWRlIiBkPSJNMzAuMjIxLS4wMDJMMTMuODg3IDE2LjE2IDQuMDUyIDguNzQ2IDAgMTAuMTAyVjI5LjlsNC4wNTIgMS4zNTYgOS44MzUtNy40MTQgMTYuMzM0IDE2LjE2TDQwIDM1Ljg0MlY0LjE1OGwtOS43NzktNC4xNnpNNC4wNTIgMjUuODlWMTQuMTExTDEwLjAwNCAyMGwtNS45NTIgNS44OXpNMzAgMjguNDcyTDE4Ljk4MyAyMCAzMCAxMS41Mjh2MTYuOTQ0eiIvPg0KPC9zdmc+"
       },
       "defaultInstallDirectory": "[ProgramFilesFolder]Microsoft Visual Studio\\2017\\FeedbackClient",
-      "releaseNotes": "https://go.microsoft.com/fwlink/?LinkId=660692#15.9.86",
+      "releaseNotes": "https://go.microsoft.com/fwlink/?LinkId=660692#15.9.87",
       "thirdPartyNotices": "https://go.microsoft.com/fwlink/?LinkId=660708",
       "dependencies": {
         "Microsoft.VisualStudio.Workload.FeedbackClient": "[15.0,16.0)"
@@ -190098,7 +190098,7 @@
     },
     {
       "id": "Microsoft.VisualStudio.Product.Professional",
-      "version": "15.9.37930.9",
+      "version": "15.9.38010.15",
       "type": "Product",
       "installParams": {
         "fileName": "[InstallDir]\\Common7\\IDE\\VSFinalizer.exe",
@@ -190132,7 +190132,7 @@
         "base64": "PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+DQogIDxzdHlsZT4uaWNvbi1jYW52YXMtdHJhbnNwYXJlbnR7b3BhY2l0eTowO2ZpbGw6I2Y2ZjZmNn0uYnJhbmQtdnNpZGV7ZmlsbDojODY1ZmM1fTwvc3R5bGU+DQogIDxwYXRoIGNsYXNzPSJpY29uLWNhbnZhcy10cmFuc3BhcmVudCIgZD0iTTI0IDI0SDBWMGgyNHYyNHoiIGlkPSJjYW52YXMiLz4NCiAgPHBhdGggY2xhc3M9ImJyYW5kLXZzaWRlIiBkPSJNNi4xODcgMTEuNTQ2TDExLjY5OSAxN2wzLjMtMS40MDRWNC45MDRsLTMuMy0xLjQwNC01LjUxMiA1LjQ1NC0zLjMyLTIuNTAyTDEuNSA2LjkxdjYuNjgxbDEuMzY3LjQ1OCAzLjMyLTIuNTAzem01LjUxMi00LjE1NXY1LjcxOEw3LjkwNiAxMC4yNWwzLjc5My0yLjg1OXptLTguODMyLjg3MmwyLjAwOSAxLjk4Ny0yLjAwOSAxLjk4OFY4LjI2M3pNMjQgMi40OTV2MTkuMDExTDE4IDI0IDAgMTguNXYtLjU2M2wxOCAxLjU0N1YwbDYgMi40OTV6IiBpZD0iaWNvbkJnIi8+DQo8L3N2Zz4="
       },
       "defaultInstallDirectory": "[ProgramFilesFolder]Microsoft Visual Studio\\2017\\Professional",
-      "releaseNotes": "https://go.microsoft.com/fwlink/?LinkId=660692#15.9.86",
+      "releaseNotes": "https://go.microsoft.com/fwlink/?LinkId=660692#15.9.87",
       "thirdPartyNotices": "https://go.microsoft.com/fwlink/?LinkId=660708",
       "recommendSelection": true,
       "supportsDownloadThenInstall": true,
@@ -190493,7 +190493,7 @@
     },
     {
       "id": "Microsoft.VisualStudio.Product.SQL",
-      "version": "15.9.37930.9",
+      "version": "15.9.38010.15",
       "type": "Product",
       "installParams": {
         "fileName": "[InstallDir]\\Common7\\IDE\\VSFinalizer.exe",
@@ -190527,7 +190527,7 @@
         "base64": "PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+DQogIDxzdHlsZT4uaWNvbi1jYW52YXMtdHJhbnNwYXJlbnR7b3BhY2l0eTowO2ZpbGw6I2Y2ZjZmNn0uYnJhbmQtdnNpZGV7ZmlsbDojODY1ZmM1fTwvc3R5bGU+DQogIDxwYXRoIGNsYXNzPSJpY29uLWNhbnZhcy10cmFuc3BhcmVudCIgZD0iTTI0IDI0SDBWMGgyNHYyNHoiIGlkPSJjYW52YXMiLz4NCiAgPHBhdGggY2xhc3M9ImJyYW5kLXZzaWRlIiBkPSJNNi4xODcgMTEuNTQ2TDExLjY5OSAxN2wzLjMtMS40MDRWNC45MDRsLTMuMy0xLjQwNC01LjUxMiA1LjQ1NC0zLjMyLTIuNTAyTDEuNSA2LjkxdjYuNjgxbDEuMzY3LjQ1OCAzLjMyLTIuNTAzem01LjUxMi00LjE1NXY1LjcxOEw3LjkwNiAxMC4yNWwzLjc5My0yLjg1OXptLTguODMyLjg3MmwyLjAwOSAxLjk4Ny0yLjAwOSAxLjk4OFY4LjI2M3pNMjQgMi40OTV2MTkuMDExTDE4IDI0IDAgMTguNXYtLjU2M2wxOCAxLjU0N1YwbDYgMi40OTV6IiBpZD0iaWNvbkJnIi8+DQo8L3N2Zz4="
       },
       "defaultInstallDirectory": "[ProgramFilesFolder]Microsoft Visual Studio\\2017\\SQL",
-      "releaseNotes": "https://go.microsoft.com/fwlink/?LinkId=660692#15.9.86",
+      "releaseNotes": "https://go.microsoft.com/fwlink/?LinkId=660692#15.9.87",
       "thirdPartyNotices": "https://go.microsoft.com/fwlink/?LinkId=660708",
       "dependencies": {
         "Microsoft.VisualStudio.Workload.SQL": "[15.0,16.0)"
@@ -190621,7 +190621,7 @@
     },
     {
       "id": "Microsoft.VisualStudio.Product.TeamExplorer",
-      "version": "15.9.37930.9",
+      "version": "15.9.38010.15",
       "type": "Product",
       "installParams": {
         "fileName": "[InstallDir]\\Common7\\IDE\\VSFinalizer.exe",
@@ -190655,7 +190655,7 @@
         "base64": "PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+DQogIDxzdHlsZT4uaWNvbi1jYW52YXMtdHJhbnNwYXJlbnR7b3BhY2l0eTowO2ZpbGw6I2Y2ZjZmNn0uYnJhbmQtdnNpZGV7ZmlsbDojODY1ZmM1fTwvc3R5bGU+DQogIDxwYXRoIGNsYXNzPSJpY29uLWNhbnZhcy10cmFuc3BhcmVudCIgZD0iTTI0IDI0SDBWMGgyNHYyNHoiIGlkPSJjYW52YXMiLz4NCiAgPHBhdGggY2xhc3M9ImJyYW5kLXZzaWRlIiBkPSJNNi4xODcgMTEuNTQ2TDExLjY5OSAxN2wzLjMtMS40MDRWNC45MDRsLTMuMy0xLjQwNC01LjUxMiA1LjQ1NC0zLjMyLTIuNTAyTDEuNSA2LjkxdjYuNjgxbDEuMzY3LjQ1OCAzLjMyLTIuNTAzem01LjUxMi00LjE1NXY1LjcxOEw3LjkwNiAxMC4yNWwzLjc5My0yLjg1OXptLTguODMyLjg3MmwyLjAwOSAxLjk4Ny0yLjAwOSAxLjk4OFY4LjI2M3pNMjQgMi40OTV2MTkuMDExTDE4IDI0IDAgMTguNXYtLjU2M2wxOCAxLjU0N1YwbDYgMi40OTV6IiBpZD0iaWNvbkJnIi8+DQo8L3N2Zz4="
       },
       "defaultInstallDirectory": "[ProgramFilesFolder]Microsoft Visual Studio\\2017\\TeamExplorer",
-      "releaseNotes": "https://go.microsoft.com/fwlink/?LinkId=660692#15.9.86",
+      "releaseNotes": "https://go.microsoft.com/fwlink/?LinkId=660692#15.9.87",
       "thirdPartyNotices": "https://go.microsoft.com/fwlink/?LinkId=660708",
       "dependencies": {
         "Microsoft.VisualStudio.Branding.TeamExplorer": "[15.0,16.0)",
@@ -190750,7 +190750,7 @@
     },
     {
       "id": "Microsoft.VisualStudio.Product.TestAgent",
-      "version": "15.9.37930.9",
+      "version": "15.9.38010.15",
       "type": "Product",
       "installParams": {
         "fileName": "[InstallDir]\\Common7\\IDE\\TestToolsFinalizer.exe",
@@ -190772,7 +190772,7 @@
         "base64": "PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCA0MCI+DQogIDxzdHlsZT4uaWNvbi1jYW52YXMtdHJhbnNwYXJlbnR7b3BhY2l0eTowO2ZpbGw6I2Y2ZjZmNn0uYnJhbmQtdnNpZGV7ZmlsbDojODY1ZmM1fTwvc3R5bGU+DQogIDxwYXRoIGNsYXNzPSJpY29uLWNhbnZhcy10cmFuc3BhcmVudCIgZD0iTTQwIDQwSDBWMGg0MHY0MHoiIGlkPSJjYW52YXMiLz4NCiAgPHBhdGggY2xhc3M9ImJyYW5kLXZzaWRlIiBkPSJNMzAuMjIxLS4wMDJMMTMuODg3IDE2LjE2IDQuMDUyIDguNzQ2IDAgMTAuMTAyVjI5LjlsNC4wNTIgMS4zNTYgOS44MzUtNy40MTQgMTYuMzM0IDE2LjE2TDQwIDM1Ljg0MlY0LjE1OGwtOS43NzktNC4xNnpNNC4wNTIgMjUuODlWMTQuMTExTDEwLjAwNCAyMGwtNS45NTIgNS44OXpNMzAgMjguNDcyTDE4Ljk4MyAyMCAzMCAxMS41Mjh2MTYuOTQ0eiIvPg0KPC9zdmc+"
       },
       "defaultInstallDirectory": "[ProgramFilesFolder]Microsoft Visual Studio\\2017\\TestAgent",
-      "releaseNotes": "https://go.microsoft.com/fwlink/?LinkId=660692#15.9.86",
+      "releaseNotes": "https://go.microsoft.com/fwlink/?LinkId=660692#15.9.87",
       "thirdPartyNotices": "https://go.microsoft.com/fwlink/?LinkId=660708",
       "dependencies": {
         "Microsoft.VisualStudio.Workload.TestAgent": "[15.0,16.0)"
@@ -190866,7 +190866,7 @@
     },
     {
       "id": "Microsoft.VisualStudio.Product.TestController",
-      "version": "15.9.37930.9",
+      "version": "15.9.38010.15",
       "type": "Product",
       "installParams": {
         "fileName": "[InstallDir]\\Common7\\IDE\\TestToolsFinalizer.exe",
@@ -190888,7 +190888,7 @@
         "base64": "PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCA0MCI+DQogIDxzdHlsZT4uaWNvbi1jYW52YXMtdHJhbnNwYXJlbnR7b3BhY2l0eTowO2ZpbGw6I2Y2ZjZmNn0uYnJhbmQtdnNpZGV7ZmlsbDojODY1ZmM1fTwvc3R5bGU+DQogIDxwYXRoIGNsYXNzPSJpY29uLWNhbnZhcy10cmFuc3BhcmVudCIgZD0iTTQwIDQwSDBWMGg0MHY0MHoiIGlkPSJjYW52YXMiLz4NCiAgPHBhdGggY2xhc3M9ImJyYW5kLXZzaWRlIiBkPSJNMzAuMjIxLS4wMDJMMTMuODg3IDE2LjE2IDQuMDUyIDguNzQ2IDAgMTAuMTAyVjI5LjlsNC4wNTIgMS4zNTYgOS44MzUtNy40MTQgMTYuMzM0IDE2LjE2TDQwIDM1Ljg0MlY0LjE1OGwtOS43NzktNC4xNnpNNC4wNTIgMjUuODlWMTQuMTExTDEwLjAwNCAyMGwtNS45NTIgNS44OXpNMzAgMjguNDcyTDE4Ljk4MyAyMCAzMCAxMS41Mjh2MTYuOTQ0eiIvPg0KPC9zdmc+"
       },
       "defaultInstallDirectory": "[ProgramFilesFolder]Microsoft Visual Studio\\2017\\TestController",
-      "releaseNotes": "https://go.microsoft.com/fwlink/?LinkId=660692#15.9.86",
+      "releaseNotes": "https://go.microsoft.com/fwlink/?LinkId=660692#15.9.87",
       "thirdPartyNotices": "https://go.microsoft.com/fwlink/?LinkId=660708",
       "dependencies": {
         "Microsoft.VisualStudio.Workload.TestController": "[15.0,16.0)"
@@ -190982,7 +190982,7 @@
     },
     {
       "id": "Microsoft.VisualStudio.Product.TestProfessional",
-      "version": "15.9.37930.9",
+      "version": "15.9.38010.15",
       "type": "Product",
       "installParams": {
         "fileName": "[InstallDir]\\Common7\\IDE\\VSFinalizer.exe",
@@ -191016,7 +191016,7 @@
         "base64": "PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCA0MCI+DQogIDxzdHlsZT4uaWNvbi1jYW52YXMtdHJhbnNwYXJlbnR7b3BhY2l0eTowO2ZpbGw6I2Y2ZjZmNn0uYnJhbmQtdnNpZGV7ZmlsbDojODY1ZmM1fTwvc3R5bGU+DQogIDxwYXRoIGNsYXNzPSJpY29uLWNhbnZhcy10cmFuc3BhcmVudCIgZD0iTTQwIDQwSDBWMGg0MHY0MHoiIGlkPSJjYW52YXMiLz4NCiAgPHBhdGggY2xhc3M9ImJyYW5kLXZzaWRlIiBkPSJNMzAuMjIxLS4wMDJMMTMuODg3IDE2LjE2IDQuMDUyIDguNzQ2IDAgMTAuMTAyVjI5LjlsNC4wNTIgMS4zNTYgOS44MzUtNy40MTQgMTYuMzM0IDE2LjE2TDQwIDM1Ljg0MlY0LjE1OGwtOS43NzktNC4xNnpNNC4wNTIgMjUuODlWMTQuMTExTDEwLjAwNCAyMGwtNS45NTIgNS44OXpNMzAgMjguNDcyTDE4Ljk4MyAyMCAzMCAxMS41Mjh2MTYuOTQ0eiIvPg0KPC9zdmc+"
       },
       "defaultInstallDirectory": "[ProgramFilesFolder]Microsoft Visual Studio\\2017\\TestPro",
-      "releaseNotes": "https://go.microsoft.com/fwlink/?LinkId=660692#15.9.86",
+      "releaseNotes": "https://go.microsoft.com/fwlink/?LinkId=660692#15.9.87",
       "thirdPartyNotices": "https://go.microsoft.com/fwlink/?LinkId=660708",
       "dependencies": {
         "Microsoft.VisualStudio.Workload.TestProfessional": "[15.0,16.0)"
@@ -191110,7 +191110,7 @@
     },
     {
       "id": "Microsoft.VisualStudio.Product.WDExpress",
-      "version": "15.9.37930.9",
+      "version": "15.9.38010.15",
       "type": "Product",
       "installParams": {
         "fileName": "[InstallDir]\\Common7\\IDE\\VSFinalizer.exe",
@@ -191144,7 +191144,7 @@
         "base64": "PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+DQogIDxzdHlsZT4uaWNvbi1jYW52YXMtdHJhbnNwYXJlbnR7b3BhY2l0eTowO2ZpbGw6I2Y2ZjZmNn0uYnJhbmQtdnNpZGV7ZmlsbDojODY1ZmM1fTwvc3R5bGU+DQogIDxwYXRoIGNsYXNzPSJpY29uLWNhbnZhcy10cmFuc3BhcmVudCIgZD0iTTI0IDI0SDBWMGgyNHYyNHoiIGlkPSJjYW52YXMiLz4NCiAgPHBhdGggY2xhc3M9ImJyYW5kLXZzaWRlIiBkPSJNNi4xODcgMTEuNTQ2TDExLjY5OSAxN2wzLjMtMS40MDRWNC45MDRsLTMuMy0xLjQwNC01LjUxMiA1LjQ1NC0zLjMyLTIuNTAyTDEuNSA2LjkxdjYuNjgxbDEuMzY3LjQ1OCAzLjMyLTIuNTAzem01LjUxMi00LjE1NXY1LjcxOEw3LjkwNiAxMC4yNWwzLjc5My0yLjg1OXptLTguODMyLjg3MmwyLjAwOSAxLjk4Ny0yLjAwOSAxLjk4OFY4LjI2M3pNMjQgMi40OTV2MTkuMDExTDE4IDI0IDAgMTguNXYtLjU2M2wxOCAxLjU0N1YwbDYgMi40OTV6IiBpZD0iaWNvbkJnIi8+DQo8L3N2Zz4="
       },
       "defaultInstallDirectory": "[ProgramFilesFolder]Microsoft Visual Studio\\2017\\WDExpress",
-      "releaseNotes": "https://go.microsoft.com/fwlink/?LinkId=660692#15.9.86",
+      "releaseNotes": "https://go.microsoft.com/fwlink/?LinkId=660692#15.9.87",
       "thirdPartyNotices": "https://go.microsoft.com/fwlink/?LinkId=660708",
       "dependencies": {
         "Microsoft.VisualStudio.Branding.WDExpress": "[15.0,16.0)",
@@ -227388,14 +227388,14 @@
     },
     {
       "id": "Microsoft.VisualStudio.WDExpress",
-      "version": "15.9.37930.9",
+      "version": "15.9.38010.15",
       "type": "Vsix",
       "payloads": [
         {
           "fileName": "payload.vsix",
-          "sha256": "abf306949d1247f561b36528aa29a15b45351d5cc18b95904d1877173d1b5708",
-          "size": 391202,
-          "url": "https://download.visualstudio.microsoft.com/download/pr/9c314eab-bde7-4cc1-adc1-a120c57b4b92/abf306949d1247f561b36528aa29a15b45351d5cc18b95904d1877173d1b5708/payload.vsix",
+          "sha256": "8b15d4a202776402976ca5c0d0fd26b4bc97c60288a70e2bd59b0dd6f8f84734",
+          "size": 391136,
+          "url": "https://download.visualstudio.microsoft.com/download/pr/a187f4ed-3700-475d-b62e-6b410b22d613/8b15d4a202776402976ca5c0d0fd26b4bc97c60288a70e2bd59b0dd6f8f84734/payload.vsix",
           "signer": {
             "$ref": "1"
           }
@@ -227405,7 +227405,7 @@
         "ignoreChanges": true
       },
       "installSizes": {
-        "targetDrive": 1213530
+        "targetDrive": 1213410
       },
       "dependencies": {
         "Microsoft.VisualStudio.WDExpress.Resources": "[15.0,16.0)"
@@ -237021,14 +237021,14 @@
     },
     {
       "id": "Microsoft.VisualStudio.Windows.Tools.Executables",
-      "version": "15.9.37930.9",
+      "version": "15.9.38010.15",
       "type": "Vsix",
       "payloads": [
         {
           "fileName": "payload.vsix",
-          "sha256": "15d52be244a4a4902bdebf2888d0d8bba562aae14935ff765de4dc253358568d",
-          "size": 90953,
-          "url": "https://download.visualstudio.microsoft.com/download/pr/9c314eab-bde7-4cc1-adc1-a120c57b4b92/15d52be244a4a4902bdebf2888d0d8bba562aae14935ff765de4dc253358568d/payload.vsix",
+          "sha256": "94994e82756b34dadea23ace765cbbf2d778a11738f28dbea984eadc3fea7df7",
+          "size": 90858,
+          "url": "https://download.visualstudio.microsoft.com/download/pr/a187f4ed-3700-475d-b62e-6b410b22d613/94994e82756b34dadea23ace765cbbf2d778a11738f28dbea984eadc3fea7df7/payload.vsix",
           "signer": {
             "$ref": "1"
           }
@@ -237038,7 +237038,7 @@
         "ignoreChanges": true
       },
       "installSizes": {
-        "targetDrive": 178426
+        "targetDrive": 178306
       }
     },
     {
@@ -249248,14 +249248,14 @@
     },
     {
       "id": "Microsoft.VisualStudio.XamlDesigner.Executables",
-      "version": "15.9.37930.9",
+      "version": "15.9.38010.15",
       "type": "Vsix",
       "payloads": [
         {
           "fileName": "payload.vsix",
-          "sha256": "766f0a4c24727a6f1c74c258952ed42d3f2b0996def66a21cd3395dd001ba51a",
-          "size": 129260,
-          "url": "https://download.visualstudio.microsoft.com/download/pr/9c314eab-bde7-4cc1-adc1-a120c57b4b92/766f0a4c24727a6f1c74c258952ed42d3f2b0996def66a21cd3395dd001ba51a/payload.vsix",
+          "sha256": "9cba830b98283e0f174e37de73e26fad8f1eb3d6a90f6b507df744510e4d2f7e",
+          "size": 129249,
+          "url": "https://download.visualstudio.microsoft.com/download/pr/a187f4ed-3700-475d-b62e-6b410b22d613/9cba830b98283e0f174e37de73e26fad8f1eb3d6a90f6b507df744510e4d2f7e/payload.vsix",
           "signer": {
             "$ref": "1"
           }
@@ -249265,7 +249265,7 @@
         "ignoreChanges": true
       },
       "installSizes": {
-        "targetDrive": 344603
+        "targetDrive": 344563
       }
     },
     {
@@ -265455,23 +265455,23 @@
     },
     {
       "id": "TALayout",
-      "version": "15.9.37930.9",
+      "version": "15.9.38010.15",
       "type": "Exe",
       "payloads": [
         {
           "fileName": "vs_testcontroller_testagent.ps1",
-          "sha256": "2b6c6205f78452490124634af12578c6e62adedbb585184addb12ceb6887f355",
-          "size": 23160,
-          "url": "https://download.visualstudio.microsoft.com/download/pr/9f37a09e-549f-4e7a-ab7d-0cb03f51366f/2b6c6205f78452490124634af12578c6e62adedbb585184addb12ceb6887f355/vs_testcontroller_testagent.ps1",
+          "sha256": "ab692e26d2ef22924741cb739786189aa8f91a9454d195bf8c4aaaf81922d8ec",
+          "size": 23100,
+          "url": "https://download.visualstudio.microsoft.com/download/pr/1cd71a7f-eeef-45cd-9dab-4abc538d5556/ab692e26d2ef22924741cb739786189aa8f91a9454d195bf8c4aaaf81922d8ec/vs_testcontroller_testagent.ps1",
           "signer": {
             "$ref": "3"
           }
         },
         {
           "fileName": "vs_testcontroller_testagent.exe",
-          "sha256": "c157138eee1d0637a0a80cf94c7eec42f3ca92b4904e411172efc73832cd1ae4",
-          "size": 4420880,
-          "url": "https://download.visualstudio.microsoft.com/download/pr/9f37a09e-549f-4e7a-ab7d-0cb03f51366f/c157138eee1d0637a0a80cf94c7eec42f3ca92b4904e411172efc73832cd1ae4/vs_testcontroller_testagent.exe",
+          "sha256": "03131f2ac27a25af41aa984b722a66238ec785c90c1d5eab39c3d4c44feef3fb",
+          "size": 4421168,
+          "url": "https://download.visualstudio.microsoft.com/download/pr/1cd71a7f-eeef-45cd-9dab-4abc538d5556/03131f2ac27a25af41aa984b722a66238ec785c90c1d5eab39c3d4c44feef3fb/vs_testcontroller_testagent.exe",
           "signer": {
             "$ref": "3"
           }
@@ -265480,7 +265480,7 @@
           "fileName": "vs_installer.opc",
           "sha256": "0f0cc11f000593a064d419462a8467b529fed8075b21a605a40785baa3d2f611",
           "size": 22461354,
-          "url": "https://download.visualstudio.microsoft.com/download/pr/9c314eab-bde7-4cc1-adc1-a120c57b4b92/0F0CC11F000593A064D419462A8467B529FED8075B21A605A40785BAA3D2F611/vs_installer.opc",
+          "url": "https://download.visualstudio.microsoft.com/download/pr/a187f4ed-3700-475d-b62e-6b410b22d613/0F0CC11F000593A064D419462A8467B529FED8075B21A605A40785BAA3D2F611/vs_installer.opc",
           "signer": {
             "$ref": "1"
           }
@@ -265488,23 +265488,23 @@
       ],
       "installParams": {
         "fileName": "[SystemFolder]\\WindowsPowerShell\\v1.0\\powershell.exe",
-        "parameters": "-NoLogo -NoProfile -ExecutionPolicy Bypass -InputFormat None -Command \"& \"\"\"[PackageDir]\\vs_testcontroller_testagent.ps1\"\"\" -WorkingPath \"\"\"[PackageDir]\"\"\" -TargetPath \"\"\"[installDir]\"\"\" -Operation Install -InstallChannelUri \"\"\"[installChannelUri]\"\"\" -ChannelUri \"\"\"[channelUri]\"\"\" -ChannelId \"\"\"[channelId]\"\"\" -InstallCatalogUri \"\"\"[catalogPath]\"\"\" -PackageVersion \"\"\"15.0.37930.09\"\"\" -LogFilePath \"\"\"[LogFile]\"\"\"\";exit $LASTEXITCODE"
+        "parameters": "-NoLogo -NoProfile -ExecutionPolicy Bypass -InputFormat None -Command \"& \"\"\"[PackageDir]\\vs_testcontroller_testagent.ps1\"\"\" -WorkingPath \"\"\"[PackageDir]\"\"\" -TargetPath \"\"\"[installDir]\"\"\" -Operation Install -InstallChannelUri \"\"\"[installChannelUri]\"\"\" -ChannelUri \"\"\"[channelUri]\"\"\" -ChannelId \"\"\"[channelId]\"\"\" -InstallCatalogUri \"\"\"[catalogPath]\"\"\" -PackageVersion \"\"\"15.0.38010.15\"\"\" -LogFilePath \"\"\"[LogFile]\"\"\"\";exit $LASTEXITCODE"
       },
       "repairParams": {
         "fileName": "[SystemFolder]\\WindowsPowerShell\\v1.0\\powershell.exe",
-        "parameters": "-NoLogo -NoProfile -ExecutionPolicy Bypass -InputFormat None -Command \"& \"\"\"[PackageDir]\\vs_testcontroller_testagent.ps1\"\"\" -WorkingPath \"\"\"[PackageDir]\"\"\" -TargetPath \"\"\"[installDir]\"\"\" -Operation Repair -InstallChannelUri \"\"\"[installChannelUri]\"\"\" -ChannelUri \"\"\"[channelUri]\"\"\" -ChannelId \"\"\"[channelId]\"\"\" -InstallCatalogUri \"\"\"[catalogPath]\"\"\" -PackageVersion \"\"\"15.0.37930.09\"\"\" -LogFilePath \"\"\"[LogFile]\"\"\"\";exit $LASTEXITCODE"
+        "parameters": "-NoLogo -NoProfile -ExecutionPolicy Bypass -InputFormat None -Command \"& \"\"\"[PackageDir]\\vs_testcontroller_testagent.ps1\"\"\" -WorkingPath \"\"\"[PackageDir]\"\"\" -TargetPath \"\"\"[installDir]\"\"\" -Operation Repair -InstallChannelUri \"\"\"[installChannelUri]\"\"\" -ChannelUri \"\"\"[channelUri]\"\"\" -ChannelId \"\"\"[channelId]\"\"\" -InstallCatalogUri \"\"\"[catalogPath]\"\"\" -PackageVersion \"\"\"15.0.38010.15\"\"\" -LogFilePath \"\"\"[LogFile]\"\"\"\";exit $LASTEXITCODE"
       },
       "uninstallParams": {
         "fileName": "[SystemFolder]\\WindowsPowerShell\\v1.0\\powershell.exe",
-        "parameters": "-NoLogo -NoProfile -ExecutionPolicy Bypass -InputFormat None -Command \"& \"\"\"[PackageDir]\\vs_testcontroller_testagent.ps1\"\"\" -WorkingPath \"\"\"[PackageDir]\"\"\" -TargetPath \"\"\"[installDir]\"\"\" -Operation Uninstall -InstallChannelUri \"\"\"[installChannelUri]\"\"\" -ChannelUri \"\"\"[channelUri]\"\"\" -ChannelId \"\"\"[channelId]\"\"\" -InstallCatalogUri \"\"\"[catalogPath]\"\"\" -PackageVersion \"\"\"15.0.37930.09\"\"\" -LogFilePath \"\"\"[LogFile]\"\"\"\";exit $LASTEXITCODE"
+        "parameters": "-NoLogo -NoProfile -ExecutionPolicy Bypass -InputFormat None -Command \"& \"\"\"[PackageDir]\\vs_testcontroller_testagent.ps1\"\"\" -WorkingPath \"\"\"[PackageDir]\"\"\" -TargetPath \"\"\"[installDir]\"\"\" -Operation Uninstall -InstallChannelUri \"\"\"[installChannelUri]\"\"\" -ChannelUri \"\"\"[channelUri]\"\"\" -ChannelId \"\"\"[channelId]\"\"\" -InstallCatalogUri \"\"\"[catalogPath]\"\"\" -PackageVersion \"\"\"15.0.38010.15\"\"\" -LogFilePath \"\"\"[LogFile]\"\"\"\";exit $LASTEXITCODE"
       },
       "layoutParams": {
         "fileName": "[SystemFolder]\\WindowsPowerShell\\v1.0\\powershell.exe",
-        "parameters": "-NoLogo -NoProfile -ExecutionPolicy Bypass -InputFormat None -Command \"& \"\"\"[PackageLayoutDir]\\vs_testcontroller_testagent.ps1\"\"\" -WorkingPath \"\"\"[PackageLayoutDir]\"\"\" -TargetPath \"\"\"[PackageLayoutDir]\"\"\" -Operation Layout -InstallChannelUri \"\"\"[installChannelUri]\"\"\" -ChannelUri \"\"\"[channelUri]\"\"\" -ChannelId \"\"\"[channelId]\"\"\" -InstallCatalogUri \"\"\"[catalogPath]\"\"\" -PackageVersion \"\"\"15.0.37930.09\"\"\"\";exit $LASTEXITCODE"
+        "parameters": "-NoLogo -NoProfile -ExecutionPolicy Bypass -InputFormat None -Command \"& \"\"\"[PackageLayoutDir]\\vs_testcontroller_testagent.ps1\"\"\" -WorkingPath \"\"\"[PackageLayoutDir]\"\"\" -TargetPath \"\"\"[PackageLayoutDir]\"\"\" -Operation Layout -InstallChannelUri \"\"\"[installChannelUri]\"\"\" -ChannelUri \"\"\"[channelUri]\"\"\" -ChannelId \"\"\"[channelId]\"\"\" -InstallCatalogUri \"\"\"[catalogPath]\"\"\" -PackageVersion \"\"\"15.0.38010.15\"\"\"\";exit $LASTEXITCODE"
       },
       "layoutInstallParams": {
         "fileName": "[SystemFolder]\\WindowsPowerShell\\v1.0\\powershell.exe",
-        "parameters": "-NoLogo -NoProfile -ExecutionPolicy Bypass -InputFormat None -Command \"& \"\"\"[PackageDir]\\vs_testcontroller_testagent.ps1\"\"\" -WorkingPath \"\"\"[PackageLayoutDir]\"\"\" -TargetPath \"\"\"[installDir]\"\"\" -Operation InstallFromLayout -InstallChannelUri \"\"\"[installChannelUri]\"\"\" -ChannelUri \"\"\"[channelUri]\"\"\" -ChannelId \"\"\"[channelId]\"\"\" -InstallCatalogUri \"\"\"[catalogPath]\"\"\" -PackageVersion \"\"\"15.0.37930.09\"\"\" -LogFilePath \"\"\"[LogFile]\"\"\"\";exit $LASTEXITCODE"
+        "parameters": "-NoLogo -NoProfile -ExecutionPolicy Bypass -InputFormat None -Command \"& \"\"\"[PackageDir]\\vs_testcontroller_testagent.ps1\"\"\" -WorkingPath \"\"\"[PackageLayoutDir]\"\"\" -TargetPath \"\"\"[installDir]\"\"\" -Operation InstallFromLayout -InstallChannelUri \"\"\"[installChannelUri]\"\"\" -ChannelUri \"\"\"[channelUri]\"\"\" -ChannelId \"\"\"[channelId]\"\"\" -InstallCatalogUri \"\"\"[catalogPath]\"\"\" -PackageVersion \"\"\"15.0.38010.15\"\"\" -LogFilePath \"\"\"[LogFile]\"\"\"\";exit $LASTEXITCODE"
       },
       "installSizes": {
         "systemDrive": 943718400
@@ -265516,7 +265516,7 @@
             "registryKey": "HKEY_LOCAL_MACHINE\\Software\\Microsoft\\VisualStudio\\15.0\\Setup\\testagentlayout\\[channelId]",
             "id": "TestAgentLayoutReg",
             "registryValue": "Version",
-            "registryData": "[15.0.37930.09]"
+            "registryData": "[15.0.38010.15]"
           }
         ]
       }
@@ -265850,9 +265850,9 @@
         },
         {
           "fileName": "WinSdkInstaller.exe",
-          "sha256": "c82767c47c0b1a6090e294134ca31e271358c2c04de0a5814d47e12c0540482f",
+          "sha256": "abae0c942f9d3542fbf2a10cd88db45969511fdc5dad3dc7a2becbfc19425a4f",
           "size": 22528,
-          "url": "https://download.visualstudio.microsoft.com/download/pr/9f37a09e-549f-4e7a-ab7d-0cb03f51366f/c82767c47c0b1a6090e294134ca31e271358c2c04de0a5814d47e12c0540482f/WinSdkInstaller.exe",
+          "url": "https://download.visualstudio.microsoft.com/download/pr/1cd71a7f-eeef-45cd-9dab-4abc538d5556/abae0c942f9d3542fbf2a10cd88db45969511fdc5dad3dc7a2becbfc19425a4f/WinSdkInstaller.exe",
           "signer": {
             "$ref": "3"
           }
@@ -268378,9 +268378,9 @@
         },
         {
           "fileName": "WinSdkInstaller.exe",
-          "sha256": "c82767c47c0b1a6090e294134ca31e271358c2c04de0a5814d47e12c0540482f",
+          "sha256": "abae0c942f9d3542fbf2a10cd88db45969511fdc5dad3dc7a2becbfc19425a4f",
           "size": 22528,
-          "url": "https://download.visualstudio.microsoft.com/download/pr/9f37a09e-549f-4e7a-ab7d-0cb03f51366f/c82767c47c0b1a6090e294134ca31e271358c2c04de0a5814d47e12c0540482f/WinSdkInstaller.exe",
+          "url": "https://download.visualstudio.microsoft.com/download/pr/1cd71a7f-eeef-45cd-9dab-4abc538d5556/abae0c942f9d3542fbf2a10cd88db45969511fdc5dad3dc7a2becbfc19425a4f/WinSdkInstaller.exe",
           "signer": {
             "$ref": "3"
           }
@@ -268666,10 +268666,10 @@
     "signInfo": {
       "signatureMethod": "sha256RSA_cng",
       "digestMethod": "sha256",
-      "digestValue": "B2IxwBe4/sqgpla88S5LWCTdbC0/GJaJyf5bTSH7YQg=",
+      "digestValue": "ybrEgfShldCq1QppHOGLSscrM0AF1mI7oUZLutuYPDs=",
       "canonicalization": ""
     },
-    "signatureValue": "SS7yEvgntqT+JxLOwQRiQLvDM4ejYfEckMRLwpGkYSUtvNQ7FRb8bAJd8X+/Ix5Xu9MNV9fp7owX9xQB3KGNkkja5cahx3u135EnUaBXCSbcbSPYWxmK7dtJ4b1SzvSoG4XUqS4Bxb09Sjwt0ByH9JbRn2lKDpE8QXirXOOJ7KFTUFBNNF2aXuKkW2nQoTZupZHoiyhA9tekC2V3biCTfAry0l+oyh+IIhoQJFO3yxyGxXROwsVOayhNqIYSE3BRX+Yu1YcNt7QEgcC7q5+Z9unqYdjx95TEuvLk1ICCbyhR1mXfnJ/OP3Mw/8eyR3n3b/cDGi47iyKHsnbW5VOwCA==",
+    "signatureValue": "Ndq0/cB9KR00tN2S2P/8ZhFyWUBC1jwbePal6HPvhFGbakdibiwdSHXTHwImT/UFnxqrgEqdn4Kv+4pcHIMaKAFEzpyqB05LZj5+7y7IeCORTZb0OMEvAZmyRizH+wXe4x5FIMAYA3TCKkeRz5v3M7NAFvX62O2rXeNIX1JNGDsttu1fFwSS+GX5cdoL0jA4Dq+TTh1B1lad1hbmE5EXzqvrYZ2vcxzN6PNMVr9TMp5r/u4cLSw9Y4ynKQ9IesniZFOSkbVFt7p8W14DnOfErI7lJf/+eTcUuvrbGf9SNawWae2yuSCGGeW9eUuG5eFboBqZ3k7/rTQrxe5Dw9/GXg==",
     "keyInfo": {
       "keyValue": {
         "rsaKeyValue": {
@@ -268685,13 +268685,13 @@
     },
     "counterSign": {
       "x509Data": [
-        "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",
+        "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"
       ],
-      "timestamp": "2026-11-30-04:46:12",
+      "timestamp": "2026-12-10-10:56:18",
       "counterSignatureMethod": "timeStamp",
-      "counterSignature": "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"
+      "counterSignature": "MIIXmAYJKoZIhvcNAQcCoIIXiTCCF4UCAQMxDzANBglghkgBZQMEAgEFADCCAV0GCyqGSIb3DQEJEAEEoIIBTASCAUgwggFEAgEBBgorBgEEAYRZCgMBMDEwDQYJYIZIAWUDBAIBBQAEIKuVAIzZdCe2uo9iiWOFX+qUfSC6xbsa6AzNlpJQjkUyAgZrAW22HmAYEzIwMjYxMjExMDY1NjE4LjA0OVowBIACAfQCAeaggdmkgdYwgdMxCzAJBgNVBAYTAlVTMRMwEQYDVQQIEwpXYXNoaW5ndG9uMRAwDgYDVQQHEwdSZWRtb25kMR4wHAYDVQQKExVNaWNyb3NvZnQgQ29ycG9yYXRpb24xLTArBgNVBAsTJE1pY3Jvc29mdCBJcmVsYW5kIE9wZXJhdGlvbnMgTGltaXRlZDEnMCUGA1UECxMeblNoaWVsZCBUU1MgRVNOOjRDMUEtMDVFMC1EOTQ3MSUwIwYDVQQDExxNaWNyb3NvZnQgVGltZS1TdGFtcCBTZXJ2aWNloIIR+zCCBygwggUQoAMCAQICEzMAAAI0U6FnlOG8GEcAAQAAAjQwDQYJKoZIhvcNAQELBQAwfDELMAkGA1UEBhMCVVMxEzARBgNVBAgTCldhc2hpbmd0b24xEDAOBgNVBAcTB1JlZG1vbmQxHjAcBgNVBAoTFU1pY3Jvc29mdCBDb3Jwb3JhdGlvbjEmMCQGA1UEAxMdTWljcm9zb2Z0IFRpbWUtU3RhbXAgUENBIDIwMTAwHhcNMjYxMDE1MTgzNzQxWhcNMjgwMTExMTgzNzQxWjCB0zELMAkGA1UEBhMCVVMxEzARBgNVBAgTCldhc2hpbmd0b24xEDAOBgNVBAcTB1JlZG1vbmQxHjAcBgNVBAoTFU1pY3Jvc29mdCBDb3Jwb3JhdGlvbjEtMCsGA1UECxMkTWljcm9zb2Z0IElyZWxhbmQgT3BlcmF0aW9ucyBMaW1pdGVkMScwJQYDVQQLEx5uU2hpZWxkIFRTUyBFU046NEMxQS0wNUUwLUQ5NDcxJTAjBgNVBAMTHE1pY3Jvc29mdCBUaW1lLVN0YW1wIFNlcnZpY2UwggIiMA0GCSqGSIb3DQEBAQUAA4ICDwAwggIKAoICAQC/UOUa8pnnNiMcQUirngCZ4xT3dXdfZVNzFn8HJImQx4ojwD1wcEyC7LXdtBfRU7OvDRH4YAJd+on8LUOenF6XTDxZlcjmhQoEDWtoWENRKtqeZImyyRR0k4bPa36Rm6MJJhWo5KYm6xlYWA6CtHeQbWdP1M7QS1hug7kIA8U+yrF5N7szqgRnzgj9hEdbRqXzvysqi4HUv5A7JPD004GNWqCex3eSKS9vox3x4tzlVbaCzuxKSNCSEzPokADUruU5Af3MHNEl7Kyl6UQ+8gOv8eop/eLH/Yi7ptTr2vQCB9ISUrjyxxEumkH7ijALf5B5AehrhlvptfLzKkZtGi2zOAcDVh7z9fg4ADNOIASKXCH195bhKCXQF73lMJ/kqoJ+ZvavH5H+zC6NNFYGsN1xdOun4/yB09G55NOCtO90aJs5C14/Rto5g5gsTV8bUxBofxB5r6Hmt/te5OZNGnYsP/+591NEvBrzOdBNLNVNWhCwGZ4QCuI9h0xRMStziCvpvm32NwSMU2wNtm9eOrDE5qV5bqshmjz5rQxcat3YjFlMh2eZxy23tz8FWTbluvb2YDFrMWzaFYZzVaKt39daXuuCFXWJSM9q/0xVJzTwBxVV6jClK8RQH82zECjBrcPLYQQ50BIr8eQvk/KL8R9Pk3HN2LX1uBxWEdbq0IekRwIDAQABo4IBSTCCAUUwHQYDVR0OBBYEFATF4wMt0WGAFRQjTGPsxoz4uVUCMB8GA1UdIwQYMBaAFJ+nFV0AXmJdg/Tl0mWnG1M1GelyMF8GA1UdHwRYMFYwVKBSoFCGTmh0dHA6Ly93d3cubWljcm9zb2Z0LmNvbS9wa2lvcHMvY3JsL01pY3Jvc29mdCUyMFRpbWUtU3RhbXAlMjBQQ0ElMjAyMDEwKDEpLmNybDBsBggrBgEFBQcBAQRgMF4wXAYIKwYBBQUHMAKGUGh0dHA6Ly93d3cubWljcm9zb2Z0LmNvbS9wa2lvcHMvY2VydHMvTWljcm9zb2Z0JTIwVGltZS1TdGFtcCUyMFBDQSUyMDIwMTAoMSkuY3J0MAwGA1UdEwEB/wQCMAAwFgYDVR0lAQH/BAwwCgYIKwYBBQUHAwgwDgYDVR0PAQH/BAQDAgeAMA0GCSqGSIb3DQEBCwUAA4ICAQCSdKosNaR7aLR/2XRhn9VlQhDAweocbH7+ioqHqyNHmgyJtLCsiC2HTaQZC/amekq4XecPE8zVdHf4yMS2A71ZQivbmu89kz3cU+cu1t686SqQE29ynd1QEQObPHcW4qAmh4JrLo5cvVuA/QGp9iUhtbIqap7PrPyjlS+M9RgjwrWPKvjZ3s6rI9OEE8lSxM4obyCBP2ZaPjpjEpfGZS3gG6Oh9KHRcpASeu2INEzOsbORhXwmeJ7AGzJaChipxQk6q0vIG7QSwhsd6MyuU9VvyjZfIPzBvbvW2Mh3w/O8tWuGt8W3sxm2BJVDejENiqyDjWP8PyqYcmDk0uz1mWPpn/ujVZiRm6q8umx3qTBqfszFfvb0nXm4ToDYStt64SK1NpebG1BG6NLYNHphKbkYiU+wZTpKjyEGWtycIWblx9vAAcRbEvE1oaHAmMX6V5OPINudrdAeur6nvPzIiwLD9p7j4vBQTzBtfydIqceDznfqlZrSi9Fkw+X+K7gffl78y6vCBfGq5edpghb0nFQ7PoNvQo8bPNkAhxMV2mmWWmVDlkyG9L6vqwyhBao2mZlbjOK7qXttyvWoXIsl1DOMEW+yZL3n+KLXf76RSEFvPJmvDwz3wLcdD3C3I1WV+ZMRkoywapbUiXPAfNVhAUXkZbEFPVNyR42jLPsl94/zPzCCB3EwggVZoAMCAQICEzMAAAAVxedrngKbSZkAAAAAABUwDQYJKoZIhvcNAQELBQAwgYgxCzAJBgNVBAYTAlVTMRMwEQYDVQQIEwpXYXNoaW5ndG9uMRAwDgYDVQQHEwdSZWRtb25kMR4wHAYDVQQKExVNaWNyb3NvZnQgQ29ycG9yYXRpb24xMjAwBgNVBAMTKU1pY3Jvc29mdCBSb290IENlcnRpZmljYXRlIEF1dGhvcml0eSAyMDEwMB4XDTIxMDkzMDE4MjIyNVoXDTMwMDkzMDE4MzIyNVowfDELMAkGA1UEBhMCVVMxEzARBgNVBAgTCldhc2hpbmd0b24xEDAOBgNVBAcTB1JlZG1vbmQxHjAcBgNVBAoTFU1pY3Jvc29mdCBDb3Jwb3JhdGlvbjEmMCQGA1UEAxMdTWljcm9zb2Z0IFRpbWUtU3RhbXAgUENBIDIwMTAwggIiMA0GCSqGSIb3DQEBAQUAA4ICDwAwggIKAoICAQDk4aZM57RyIQt5osvXJHm9DtWC0/3unAcH0qlsTnXIyjVX9gF/bErg4r25PhdgM/9cT8dm95VTcVrifkpa/rg2Z4VGIwy1jRPPdzLAEBjoYH1qUoNEt6aORmsHFPPFdvWGUNzBRMhxXFExN6AKOG6N7dcP2CZTfDlhAnrEqv1yaa8dq6z2Nr41JmTamDu6GnszrYBbfowQHJ1S/rboYiXcag/PXfT+jlPP1uyFVk3v3byNpOORj7I5LFGc6XBpDco2LXCOMcg1KL3jtIckw+DJj361VI/c+gVVmG1oO5pGve2krnopN6zL64NF50ZuyjLVwIYwXE8s4mKyzbnijYjklqwBSru+cakXW2dg3viSkR4dPf0gz3N9QZpGdc3EXzTdEonW/aUgfX782Z5F37ZyL9t9X4C626p+Nuw2TPYrbqgSUei/BQOj0XOmTTd0lBw0gg/wEPK3Rxjtp+iZfD9M269ewvPV2HM9Q07BMzlMjgK8QmguEOqEUUbi0b1qGFphAXPKZ6Je1yh2AuIzGHLXpyDwwvoSCtdjbwzJNmSLW6CmgyFdXzB0kZSU2LlQ+QuJYfM2BjUYhEfb3BvR/bLUHMVr9lxSUV0S2yW6r1AFemzFER1y7435UsSFF5PAPBXbGjfHCBUYP3irRbb1Hode2o+eFnJpxq57t7c+auIurQIDAQABo4IB3TCCAdkwEgYJKwYBBAGCNxUBBAUCAwEAATAjBgkrBgEEAYI3FQIEFgQUKqdS/mTEmr6CkTxGNSnPEP8vBO4wHQYDVR0OBBYEFJ+nFV0AXmJdg/Tl0mWnG1M1GelyMFwGA1UdIARVMFMwUQYMKwYBBAGCN0yDfQEBMEEwPwYIKwYBBQUHAgEWM2h0dHA6Ly93d3cubWljcm9zb2Z0LmNvbS9wa2lvcHMvRG9jcy9SZXBvc2l0b3J5Lmh0bTATBgNVHSUEDDAKBggrBgEFBQcDCDAZBgkrBgEEAYI3FAIEDB4KAFMAdQBiAEMAQTALBgNVHQ8EBAMCAYYwDwYDVR0TAQH/BAUwAwEB/zAfBgNVHSMEGDAWgBTV9lbLj+iiXGJo0T2UkFvXzpoYxDBWBgNVHR8ETzBNMEugSaBHhkVodHRwOi8vY3JsLm1pY3Jvc29mdC5jb20vcGtpL2NybC9wcm9kdWN0cy9NaWNSb29DZXJBdXRfMjAxMC0wNi0yMy5jcmwwWgYIKwYBBQUHAQEETjBMMEoGCCsGAQUFBzAChj5odHRwOi8vd3d3Lm1pY3Jvc29mdC5jb20vcGtpL2NlcnRzL01pY1Jvb0NlckF1dF8yMDEwLTA2LTIzLmNydDANBgkqhkiG9w0BAQsFAAOCAgEAnVV9/Cqt4SwfZwExJFvhnnJL/Klv6lwUtj5OR2R4sQaTlz0xM7U518JxNj/aZGx80HU5bbsPMeTCj/ts0aGUGCLu6WZnOlNN3Zi6th542DYunKmCVgADsAW+iehp4LoJ7nvfam++Kctu2D9IdQHZGN5tggz1bSNU5HhTdSRXud2f8449xvNo32X2pFaq95W2KFUn0CS9QKC/GbYSEhFdPSfgQJY4rPf5KYnDvBewVIVCs/wMnosZiefwC2qBwoEZQhlSdYo2wh3DYXMuLGt7bj8sCXgU6ZGyqVvfSaN0DLzskYDSPeZKPmY7T7uG+jIa2Zb0j/aRAfbOxnT99kxybxCrdTDFNLB62FD+CljdQDzHVG2dY3RILLFORy3BFARxv2T5JL5zbcqOCb2zAVdJVGTZc9d/HltEAY5aGZFrDZ+kKNxnGSgkujhLmm77IVRrakURR6nxt67I6IleT53S0Ex2tVdUCbFpAUR+fKFhbHP+CrvsQWY9af3LwUFJfn6Tvsv4O+S3Fb+0zj6lMVGEvL8CwYKiexcdFYmNcP7ntdAoGokLjzbaukz5m/8K6TT4JDVnK+ANuOaMmdbhIurwJ0I9JZTmdHRbatGePu1+oDEzfbzL6Xu/OHBE0ZDxyKs6ijoIYn/ZcGNTTY3ugm2lBRDBcQZqELQdVTNYs6FwZvKhggNWMIICPgIBATCCAQGhgdmkgdYwgdMxCzAJBgNVBAYTAlVTMRMwEQYDVQQIEwpXYXNoaW5ndG9uMRAwDgYDVQQHEwdSZWRtb25kMR4wHAYDVQQKExVNaWNyb3NvZnQgQ29ycG9yYXRpb24xLTArBgNVBAsTJE1pY3Jvc29mdCBJcmVsYW5kIE9wZXJhdGlvbnMgTGltaXRlZDEnMCUGA1UECxMeblNoaWVsZCBUU1MgRVNOOjRDMUEtMDVFMC1EOTQ3MSUwIwYDVQQDExxNaWNyb3NvZnQgVGltZS1TdGFtcCBTZXJ2aWNloiMKAQEwBwYFKw4DAhoDFQBVKf1xap7E6Ps9T7hyJZW8EQi8SqCBgzCBgKR+MHwxCzAJBgNVBAYTAlVTMRMwEQYDVQQIEwpXYXNoaW5ndG9uMRAwDgYDVQQHEwdSZWRtb25kMR4wHAYDVQQKExVNaWNyb3NvZnQgQ29ycG9yYXRpb24xJjAkBgNVBAMTHU1pY3Jvc29mdCBUaW1lLVN0YW1wIFBDQSAyMDEwMA0GCSqGSIb3DQEBCwUAAgUA7sWfQzAiGA8yMDI2MTIxMDIxNTkzMVoYDzIwMjYxMjExMjE1OTMxWjB0MDoGCisGAQQBhFkKBAExLDAqMAoCBQDuxZ9DAgEAMAcCAQACAgy3MAcCAQACAhQeMAoCBQDuxvDDAgEAMDYGCisGAQQBhFkKBAIxKDAmMAwGCisGAQQBhFkKAwKgCjAIAgEAAgMHoSChCjAIAgEAAgMBhqAwDQYJKoZIhvcNAQELBQADggEBACHsDFmY+ECxwtfwLz1gVqS3bRG/sf2fKwrnDQx+20lrAvSaj9X1/pPCl8iP7r7yIi3SODgRKY0BH5ASA3PnVeD4EYhhTEtMmiJCjuNZH77xmonQzfw/B/AeS+0OvP9TG+/udTbnZLxbbFCIleTtFjHcDu/RTnRD85+ccWl/30H4XH0uXWWulYpnruY37yhO1ousr5fPkD8tG8d909nkiKf1LELxHbtHkk9gwrDyItz70LjVabjOXGzDRQvOV0Ith7VvaLfCA00V7T42OWAsdvYEelOUsEHldRAvQsVelIVin36SkmzCQVuh/opRYX7959td3Jd5kOtf20ofbl71UMMxggQNMIIECQIBATCBkzB8MQswCQYDVQQGEwJVUzETMBEGA1UECBMKV2FzaGluZ3RvbjEQMA4GA1UEBxMHUmVkbW9uZDEeMBwGA1UEChMVTWljcm9zb2Z0IENvcnBvcmF0aW9uMSYwJAYDVQQDEx1NaWNyb3NvZnQgVGltZS1TdGFtcCBQQ0EgMjAxMAITMwAAAjRToWeU4bwYRwABAAACNDANBglghkgBZQMEAgEFAKCCAUowGgYJKoZIhvcNAQkDMQ0GCyqGSIb3DQEJEAEEMC8GCSqGSIb3DQEJBDEiBCBD1sX+25Fe9a+4vCyXvM6B42Ypss+RzOzGQOwIJdAO8zCB+gYLKoZIhvcNAQkQAi8xgeowgecwgeQwgb0EIEP8vaFTrZ57k68AJbxWZVFsJJJaR2PAsnkp3dl7KFFkMIGYMIGApH4wfDELMAkGA1UEBhMCVVMxEzARBgNVBAgTCldhc2hpbmd0b24xEDAOBgNVBAcTB1JlZG1vbmQxHjAcBgNVBAoTFU1pY3Jvc29mdCBDb3Jwb3JhdGlvbjEmMCQGA1UEAxMdTWljcm9zb2Z0IFRpbWUtU3RhbXAgUENBIDIwMTACEzMAAAI0U6FnlOG8GEcAAQAAAjQwIgQgCieQN0cEwsJPn3eu7RR5zPyi6nk1MtsGMY4yfV4d3sswDQYJKoZIhvcNAQELBQAEggIAXdPc+P+twgUNrYL5IsEiQj+yn6tf57ihTfDmz5mfjpfH2hZoQ2FEmXuLdAd9CnIN0sBejrYerMLD4dCaon1rhCph4X46/DzzH2hU3CU8reDDLA3GcikIH/bh9r+Zy07wtnI2LjPQzyjLhhFV+wFjv0j2X1kDtXaVbIpdRRrYyyQ58I2Vmnfyhs6of66pYz4ZxPxm4zs+KifJJR7n/9EqvxN8HOYrdM39BtMEvAqdlzcCSTE9V6WfgDENf5GxOWHCsi8nHjG9JeIIncPxCdNewvEkfdowaBXS/WmcD3sKnVLYp9T+To4+9xQx7C26EkIHJy6NNSM5tVc4+SPivd22Eji+w4Jwdojj+4M6dkAu4Wl3eg8zg2rA8cLeB7y+Ae3fC0GW9pzwp2OsNxmHju01OEK3bybcWuyCmxsPFqQ5f7PDP0ZkN2oHihoY4vajdL50lGEWlUYH5GKKNjJxNt3TsNbqqoj2NZ9sqxROtsbHdWZxNEfreDFdxFZkFzWRxGyfzcr68ZuVOCYNO4wxKj/VaXR33TKjO9Qc8UfLPEt/vMiheprhSuELFmsJ5sjHmjj4TMTtZ7fernYJKTmaN9KTgdCfug6kGO3osVen7/Sa5oF7KqVLRZSSOmbKjkW07Jjq2JNInR3Qyp9W2BjNjvRdF1mGMfXKl3PJ896awCLn4vsA"
     }
   }
 }
